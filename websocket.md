@@ -1,4 +1,4 @@
-# Example
+# Websocket
 
 	tcp {
 	  upstream backend1 {

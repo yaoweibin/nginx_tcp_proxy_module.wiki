@@ -26,9 +26,9 @@
 		#request from host name 'bar.example.com' 
 		server_name bar.example.com
 
-		#default location process handler
+		#default process handler
 		websocket_pass backend2;
-		#the request from the path of 'cat'
+		#request from path of 'cat'
 		websocket_pass /cat backend3;
 	  }
 	}

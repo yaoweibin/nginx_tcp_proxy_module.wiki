@@ -7,16 +7,16 @@
           websocket_read_timeout 1d;          
 
           upstream backend1 {
-		server 192.168.0.1:2000;
-	  }
+              server 192.168.0.1:2000;
+          }
 
           upstream backend2 {
-	       server 192.168.0.2:2000;
-	  }
+              server 192.168.0.2:2000;
+          }
 
           upstream backend3 {
-	      server 192.168.0.3:2000;
-	  }
+              server 192.168.0.3:2000;
+          }
 
           server {
               #default block if there is no host

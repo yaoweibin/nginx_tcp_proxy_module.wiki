@@ -4,7 +4,8 @@
 	tcp {
 
           timeout 1d;
-          websocket_read_timeout 1d;          
+          websocket_read_timeout 1d;
+          websocket_send_timeout 1d;         
 
           upstream backend1 {
               server 192.168.0.1:2000;
